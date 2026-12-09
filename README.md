@@ -1,2 +1,2 @@
-# bingel-athletic-outfitters
-Official BINGEL ATHLETIC OUTFITTERS website
+# bingel-athletic-outfi
+Official BINGEL ATHLETIC OUTFITTERS 
